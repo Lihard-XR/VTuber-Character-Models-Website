@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+    <title>VTuber Models</title>
+    <link rel="shortcut icon" type="image/x-icon" href="https://cdn.dribbble.com/users/230124/screenshots/10520241/media/2f48bd8b3a0bc6079d54764d0091babd.jpg">
+    <link rel="stylesheet" href="Main.css">
+  </head>
+
+  <body>
+    <nav class="navbar">
+      <div id="navbar_logo">
+        <i></i>
+        <a href="#" id="favicon">
+          <!-- <img src="favicon.png" width="30" height="24"> -->
+          VC
+        </a>
+      </div>
+      <ul class="navbar__menu">
+        <li><a href="#" class="nav_link">Home</a></li>
+        <li><a href="#" class="nav_link">About</a></li>
+        <li><a href="#scroll3" class="nav_link scroll_move">Search</a></li>
+        <li><a href="#" class="nav_link">Products</a></li>
+      </ul>
+      <ul class="navbar__icons">
+        <li><img src="https://cdn-icons-png.flaticon.com/256/1077/1077035.png" width="20px" style="filter: invert(100%);"></li>
+        <li><img src="https://creazilla-store.fra1.digitaloceanspaces.com/icons/3264057/shopping-cart-icon-md.png" width="20px" style="filter: invert(100%);"></li>
+        <li><a href="#" class="fab fa-google">sign up</a></li>
+        <li><a href="#" class="fab fa-slack">login</a></li>
+      </ul>
+    </nav>
+    
+
+    <article class="content">
+      <div class="bg1"></div>
+      <div class="Header">
+        <img class="scroll_on type_right" id="first-img" src="./images/maxresdefault.png" height="100%">
+        <h1 class="scroll_on type_top" id="Header">VTuber Character<br>Models</h1>
+        <input class="scroll_on type_bottom" id="start" type="button" value="Start">
+      </div>
+    </article>
+
+    <article class="content">
+      <div class="app scroll_on">
+        <div class="page_title">Best of this Month</div>
+        <div class="cardList">
+          <button class="cardList__btn btn btn--left">
+            <div class="icon">
+              <svg>
+                <use xlink:href="#arrow-left"></use> <!--요소 <use>는 SVG 문서 내에서 노드를 가져와 다른 곳에 복제합니다.-->
+              </svg>
+            </div>
+          </button>
+
+          <div class="cards__wrapper">
+            <div class="card current--card">
+              <div class="card__image">
+                <img src="https://i.pinimg.com/564x/6d/93/4c/6d934c58975494db18449ed24acd44d9.jpg" alt="" />
+              </div>
+            </div>
+
+            <div class="card next--card">
+              <div class="card__image">
+                <img src="https://i.pinimg.com/564x/17/85/3f/17853f4cb5a0632a1a28e18eb847108e.jpg" alt="" />
+              </div>
+            </div>
+
+            <div class="card previous--card">
+              <div class="card__image">
+                <img src="https://i.pinimg.com/564x/e1/d1/48/e1d148a04c1238104ca8e77a4406920a.jpg" alt="" />
+              </div>
+            </div>
+          </div>
+
+          <button class="cardList__btn btn btn--right">
+            <div class="icon">
+              <svg>
+                <use xlink:href="#arrow-right"></use>
+              </svg>
+            </div>
+          </button>
+        </div>
+
+        <div class="infoList">
+          <div class="info__wrapper">
+            <div class="info current--info">
+              <h1 class="text name">Olivia UhhOlivia</h1>
+              <h4 class="text location">UhhOliviaLive2d</h4>
+              <p class="text description">illustration&rigging: uhholivia</p>
+            </div>
+        
+            <div class="info next--info">
+              <h1 class="text name">None</h1>
+              <h4 class="text location">@Twitter Account</h4>
+              <p class="text description">Sazanami Toa</p>
+            </div>
+        
+            <div class="info previous--info">
+              <h1 class="text name">EB十</h1>
+              <h4 class="text location">@ebkim00</h4>
+              <p class="text description">Nerissa Ravencroft🎼holoEN</p>
+            </div>
+          </div>
+        </div>
+        
+        
+        <div class="app__bg">
+          <div class="app__bg__image current--image">
+            <img src="https://i.pinimg.com/564x/6d/93/4c/6d934c58975494db18449ed24acd44d9.jpg" alt="" />
+          </div>
+          <div class="app__bg__image next--image">
+            <img src="https://i.pinimg.com/564x/17/85/3f/17853f4cb5a0632a1a28e18eb847108e.jpg" alt="" />
+          </div>
+          <div class="app__bg__image previous--image">
+            <img src="https://i.pinimg.com/564x/e1/d1/48/e1d148a04c1238104ca8e77a4406920a.jpg" alt="" />
+          </div>
+        </div>
+      </div>   
+    
+      <svg class="icons" style="display: none;">
+        <symbol id="arrow-left" xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'>
+          <polyline points='328 112 184 256 328 400' style='fill:none;stroke:#fff;stroke-linecap:round;stroke-linejoin:round;stroke-width:48px' />
+        </symbol>
+        <symbol id="arrow-right" xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'>
+          <polyline points='184 112 328 256 184 400' style='fill:none;stroke:#fff;stroke-linecap:round;stroke-linejoin:round;stroke-width:48px' />
+        </symbol>
+      </svg>
+    </article>
+
+    <article class="content" id="scroll3">
+      <div class="search-container">
+        <h1 class="search-text scroll_on">Look for what you want</h1>
+        <div class="search-bar scroll_on">
+            <input id="search" type="search" placeholder="search">
+            <button type="submit"><img src="images/search.png"></button>
+        </div>
+      </div>
+    </article>
+
+    <article class="content">
+      <div class="bg"></div>
+
+      <div class="card-container scroll_on type_left">
+        <div class="card-box2">
+          <div class="img-gradient"></div>
+          <img src="images/virtual-1.jpg" alt="Boy">
+            <div class="text-wrap">
+              <h1>Boy</h1>
+              <p>#man #male</p>
+            </div>
+        </div>
+
+        <div class="card-box2">
+          <div class="img-gradient"></div>
+          <img src="images/virtual-2.jpg" alt="Girl">
+            <div class="text-wrap">
+              <h1>Girl</h1>
+              <p>#woman #female</p>
+            </div>
+        </div>
+
+        <div class="card-box2">
+          <div class="img-gradient"></div>
+          <img src="images/virtual-3.jpg" alt="Animal">
+            <div class="text-wrap">
+              <h1>Animal</h1>
+              <p>#animal </p>
+            </div>
+        </div>
+      </div>
+    </article>
+    
+    <footer class="content scroll_on type_bottom" role="contentinfo">
+      <div class="footer__inner ">
+        <div class="footer__text">
+          <span>team 7</span>
+          <span>© Lee & Yu</span>
+        </div>
+        <div class="footer__info">
+          <div class="left">
+            <div class="title">
+              <a href="#">sign up</a>
+            </div>
+            <p>vc is a vtuber character model site created with <br>
+              your inspiration. Discover exclusive digital items <br>
+              while buying and selling them.</p>
+            <ui class="sci">
+              <li><a href="#"><img src="images/instagram.png"></a></li>
+              <li><a href="#"><img src="images/facebook.png"></a></li>
+              <li><a href="#"><img src="images/twitter-alt.png"></a></li>
+              <li><a href="#"><img src="images/discord.png"></a></li>
+            </ui>
+          </div>
+          <div class="right">
+            <div class="one">
+              <h3>Help</h3>
+              <ul>
+                <li>
+                  <a href="#">Support</a>
+                  <em>Support You</em>
+                </li>
+                <li>
+                  <a href="#">FAQs</a>
+                  <em>FAQs adout this page</em>
+                </li>
+                <li>
+                  <a href="#">Follow</a>
+                  <em>Follow</em>
+                </li>
+                <li>
+                  <a href="#">Merchandising License</a>
+                  <em>Merchandising License</em>
+                </li>
+              </ul>
+            </div>
+            <div class="two">
+              <h3>About</h3>
+              <ul>
+                <li>
+                  <a href="#">About Us</a>
+                  <em>About Us</em>
+                </li>
+                <li>
+                  <a href="#">FAQ</a>
+                  <em>FAQ</em>
+                </li>
+                <li>
+                  <a href="#">License Summary</a>
+                  <em>FAQ</em>
+                </li>
+                <li>
+                  <a href="#">Terms of Service</a>
+                  <em>Terms of Service</em>
+                </li>
+                <li>
+                  <a href="#">Privacy Policy</a>
+                  <em>Privacy Policy</em>
+                </li>
+                <li>
+                  <a href="#">Cookies Policy</a>
+                  <em>Cookies Policy</em>
+                </li>
+                <li>
+                  <a href="#">API</a>
+                  <em>API</em>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="footer__right">
+          Copright © 2003-2023<br>
+          VC Company S.L protected by copyright law
+        </div>
+      </div>
+    </footer>
+
+    <script src='https://unpkg.com/imagesloaded@4/imagesloaded.pkgd.min.js'></script>
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/gsap/3.3.3/gsap.min.js'></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.js" integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+    <script  src="Main.js"></script>
+  </body>
+</html>
